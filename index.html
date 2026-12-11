@@ -207,11 +207,13 @@ p.lead{font-size:clamp(16px,1.3vw,18px);color:#2b2b29}
 .c-two.rev{grid-template-columns:200px 1fr}
 .pill-c{width:180px;height:180px;border-radius:50%;background:#E3E7F3;color:var(--ink);display:grid;place-items:center;text-align:center;font-weight:600;font-size:17px;line-height:1.45}
 .bm{display:grid;grid-template-columns:1.1fr auto 1fr;gap:40px;align-items:center;margin-top:48px}
-.bm-dia{position:relative;height:440px}
-.bm-dia .c{position:absolute;width:170px;height:170px;border-radius:50%;display:grid;place-items:center;text-align:center;font-weight:600;font-size:15px;line-height:1.45;background:#fff;color:var(--ink);box-shadow:0 0 0 18px rgba(255,255,255,.14)}
+.bm-dia{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}
+.bm-dia .c{width:100%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;text-align:center;font-weight:600;font-size:15px;line-height:1.45;background:#fff;color:var(--ink);box-shadow:0 0 0 12px rgba(255,255,255,.14);padding:8px}
 .bm-dia .c.me{background:#000}
-.bm-dia .c.me img{width:120px}
-.bm-dia ul{position:absolute;list-style:none;font-size:13.5px;color:rgba(255,255,255,.88);display:grid;gap:4px;max-width:260px}
+.bm-dia .c{max-width:200px;justify-self:center}
+.bm-dia .c.me img{width:72%}
+.bm-dia ul{grid-column:1/-1;list-style:none;font-size:14px;color:rgba(255,255,255,.88);display:grid;gap:4px;margin-top:14px}
+.bm-dia ul+ul{margin-top:0}
 .bm-dia li::before{content:"· ";}
 .bm .arrow{width:64px;height:64px;color:var(--lime)}
 .bm .outs{display:grid;gap:14px}
@@ -248,11 +250,6 @@ footer{padding:120px 0 24px}
   .venue .card .row img{aspect-ratio:4/3;max-width:420px}
   .venue .ph{min-height:320px}
   .venue .card{padding:28px}
-  .bm-dia{position:static;height:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}
-  .bm-dia .c{position:static;width:100%;aspect-ratio:1;height:auto;font-size:13px;box-shadow:0 0 0 8px rgba(255,255,255,.14)}
-  .bm-dia .c.me img{width:78%}
-  .bm-dia ul{position:static;grid-column:1/-1;max-width:none!important;margin-top:10px}
-  .bm-dia .c,.bm-dia ul{left:auto!important;top:auto!important}
   .partners .strip{overflow-x:auto;justify-content:flex-start;padding:24px}
   .partners img{min-width:640px}
   .services{grid-template-columns:1fr 1fr}
@@ -266,6 +263,8 @@ footer{padding:120px 0 24px}
   .core svg{width:28px;height:28px}
   .uses,.cgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .bm .arrow{transform:rotate(90deg);margin:0 auto}
+  .bm-dia{gap:12px}
+  .bm-dia .c{font-size:13px;box-shadow:0 0 0 7px rgba(255,255,255,.14)}
   .c-two.rev .pill-c{order:-1}
 }
 @media (max-width:600px){
@@ -623,11 +622,11 @@ footer{padding:120px 0 24px}
         </div>
         <div class="bm rv">
           <div class="bm-dia">
-            <div class="c" style="left:110px;top:20px">시니어<br>청년<br>지역 상인</div>
-            <div class="c" style="left:10px;top:200px">로컬 이코노미 진출<br>대기업</div>
-            <div class="c me" style="left:210px;top:200px"><img src="assets/logo-dark.svg" alt="meplace"></div>
-            <ul style="left:330px;top:10px"><li>시니어 창업 지원, 청년 고용 사업 주거 사업과 일자리를 통한 거주민 유입</li><li>지역 상인 역량 강화를 통한 골목상권 활성화 및 공동 자산화</li></ul>
-            <ul style="left:0;top:395px;max-width:360px"><li>콜라보 파트너십 및 공동사업으로 로컬 브랜딩 지원 및 지역 일자리 제공</li><li>지역개발 상품 유통망 확대 글로벌 유통망 확보 (로컬-오프쇼어-글로벌)</li></ul>
+            <div class="c">시니어<br>청년<br>지역 상인</div>
+            <div class="c">로컬 이코노미 진출<br>대기업</div>
+            <div class="c me"><img src="assets/logo-dark.svg" alt="meplace"></div>
+            <ul><li>시니어 창업 지원, 청년 고용 사업 주거 사업과 일자리를 통한 거주민 유입</li><li>지역 상인 역량 강화를 통한 골목상권 활성화 및 공동 자산화</li></ul>
+            <ul><li>콜라보 파트너십 및 공동사업으로 로컬 브랜딩 지원 및 지역 일자리 제공</li><li>지역개발 상품 유통망 확대 글로벌 유통망 확보 (로컬-오프쇼어-글로벌)</li></ul>
           </div>
           <svg class="arrow" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 32h46m0 0L36 14m18 18L36 50"/></svg>
           <div class="outs">
